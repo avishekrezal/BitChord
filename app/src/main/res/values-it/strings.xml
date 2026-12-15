@@ -212,6 +212,7 @@
     <string name="turkish">Turco</string>
     <string name="thai">Tailandese</string>
     <string name="korean">Coreano</string>
+    <string name="persian">Persiano</string>
     <string name="show_all">Mostra tutto</string>
     <string name="grid_view">Griglia</string>
     <string name="list_view">Elenco</string>
@@ -274,6 +275,8 @@
     <string name="stop_music_on_close_subtitle">Interrompe la riproduzione quando l\'app viene rimossa dalle app recenti</string>
     <string name="hide_volume_bar">Nascondi barra volume</string>
     <string name="hide_volume_bar_subtitle">Rimuove il cursore del volume dal player principale</string>
+    <string name="hide_player_handle">Nascondi maniglia del player</string>
+    <string name="hide_player_handle_subtitle">Rimuove il trattino in alto nel player principale</string>
     <string name="hide_status_bar_in_player">Nascondi barra di stato nel player</string>
     <string name="hide_status_bar_in_player_subtitle">Nasconde orologio, batteria e icone delle notifiche mentre il player principale è aperto</string>
     <string name="hide_song_status">Nascondi stato del brano</string>
@@ -288,6 +291,7 @@
     <string name="light">Chiaro</string>
     <string name="dark">Scuro</string>
     <string name="full_screen_cover_art_subtitle">Estende la copertina fino ai bordi del player invece di un quadrato</string>
+    <string name="portrait_cover_art">Copertina 4:3</string>
     <string name="full_screen_detail_cover">Copertina album/playlist a tutto schermo</string>
     <string name="full_screen_detail_cover_subtitle">Estende le copertine di album e playlist fino ai bordi della pagina invece di incorniciarle</string>
     <string name="animated_cover_art_subtitle">Riproduce il video in loop fornito da alcune release invece di una copertina statica</string>
@@ -879,6 +883,7 @@
     <string name="listen_together_top_bar_fallback">Riserva · %1$s</string>
 
     <string name="vietnamese">Vietnamita</string>
+    <string name="swedish">Svedese</string>
 
     <string name="miscellaneous_footer">Quando attivo, chiudere l\'app dalla schermata delle app recenti interrompe anche la riproduzione musicale.</string>
 
@@ -1644,4 +1649,8 @@
     <string name="source_proxy_test">Verifica il proxy di questa fonte</string>
     <string name="auto_play_on_bluetooth_connection">Riproduzione automatica alla connessione Bluetooth</string>
     <string name="auto_play_on_bluetooth_connection_subtitle">Riprende la riproduzione quando si collegano cuffie o un altoparlante Bluetooth, a meno che tu non l\'abbia messa in pausa</string>
+    <string name="disable_artist_video">Disattiva il video in loop dell\'artista</string>
+    <string name="disable_artist_video_subtitle">Mostra una foto fissa al posto del video in loop nelle pagine degli artisti e nelle scelte top della Home</string>
+    <string name="keep_screen_on">Mantieni lo schermo acceso</string>
+    <string name="keep_screen_on_subtitle">Mantiene lo schermo acceso mentre In riproduzione è aperto; il timeout del dispositivo resta invariato</string>
 </resources>

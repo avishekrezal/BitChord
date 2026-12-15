@@ -201,7 +201,9 @@
     <string name="italian">Tiếng Ý</string>
     <string name="turkish">Tiếng Thổ Nhĩ Kỳ</string>
     <string name="korean">Tiếng Hàn</string>
+    <string name="persian">Tiếng Ba Tư</string>
     <string name="vietnamese">Tiếng Việt</string>
+    <string name="swedish">Tiếng Thụy Điển</string>
     <string name="show_all">Xem tất cả</string>
     <string name="grid_view">Lưới</string>
     <string name="list_view">Danh sách</string>
@@ -271,6 +273,8 @@
     <string name="stop_music_on_close_subtitle">Dừng phát nhạc khi vuốt đóng khỏi danh sách ứng dụng gần đây</string>
     <string name="hide_volume_bar">Ẩn thanh âm lượng</string>
     <string name="hide_volume_bar_subtitle">Bỏ thanh trượt âm lượng khỏi trình phát chính</string>
+    <string name="hide_player_handle">Ẩn tay kéo trình phát</string>
+    <string name="hide_player_handle_subtitle">Bỏ gạch ở đầu trình phát chính</string>
     <string name="hide_status_bar_in_player">Ẩn thanh trạng thái trong trình phát</string>
     <string name="hide_status_bar_in_player_subtitle">Ẩn đồng hồ, pin và biểu tượng thông báo khi trình phát chính đang mở</string>
     <string name="hide_song_status">Ẩn trạng thái bài hát</string>
@@ -285,6 +289,7 @@
     <string name="light">Sáng</string>
     <string name="dark">Tối</string>
     <string name="full_screen_cover_art_subtitle">Mở rộng ảnh bìa ra các cạnh của trình phát thay vì khung vuông</string>
+    <string name="portrait_cover_art">Ảnh bìa 4:3</string>
     <string name="full_screen_detail_cover">Ảnh bìa album/danh sách phát toàn màn hình</string>
     <string name="full_screen_detail_cover_subtitle">Mở rộng ảnh bìa album và danh sách phát ra các cạnh trang thay vì khung</string>
     <string name="animated_cover_art_subtitle">Phát video vòng lặp mà một số bản phát hành cung cấp thay vì ảnh tĩnh</string>
@@ -1611,4 +1616,8 @@
     <string name="source_proxy_test">Kiểm tra proxy của nguồn này</string>
     <string name="auto_play_on_bluetooth_connection">Tự động phát khi kết nối Bluetooth</string>
     <string name="auto_play_on_bluetooth_connection_subtitle">Tiếp tục phát khi tai nghe hoặc loa Bluetooth kết nối, trừ khi bạn tự tạm dừng</string>
+    <string name="disable_artist_video">Tắt video lặp của nghệ sĩ</string>
+    <string name="disable_artist_video_subtitle">Hiển thị ảnh tĩnh thay cho video lặp trên trang nghệ sĩ và mục đề xuất hàng đầu ở Trang chủ</string>
+    <string name="keep_screen_on">Giữ màn hình luôn bật</string>
+    <string name="keep_screen_on_subtitle">Giữ màn hình bật khi màn hình Đang phát mở; thời gian chờ của thiết bị không thay đổi</string>
 </resources>

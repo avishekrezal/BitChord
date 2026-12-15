@@ -198,6 +198,7 @@
     <string name="turkish">Türkçe</string>
     <string name="thai">Tayca</string>
     <string name="korean">Korece</string>
+    <string name="persian">Farsça</string>
     <string name="show_all">Tümünü göster</string>
     <string name="grid_view">Izgara</string>
     <string name="list_view">Liste</string>
@@ -260,6 +261,8 @@
     <string name="stop_music_on_close_subtitle">Uygulama son kullanılanlardan kaydırılarak kapatıldığında çalmayı durdurur</string>
     <string name="hide_volume_bar">Ses çubuğunu gizle</string>
     <string name="hide_volume_bar_subtitle">Ses kaydırıcısını ana oynatıcıdan kaldırır</string>
+    <string name="hide_player_handle">Oynatıcı tutamacını gizle</string>
+    <string name="hide_player_handle_subtitle">Ana oynatıcının üstündeki çizgiyi kaldırır</string>
     <string name="hide_status_bar_in_player">Oynatıcıda durum çubuğunu gizle</string>
     <string name="hide_status_bar_in_player_subtitle">Ana oynatıcı açıkken saat, pil ve bildirim simgelerini gizler</string>
     <string name="hide_song_status">Şarkı durumunu gizle</string>
@@ -274,6 +277,7 @@
     <string name="light">Açık</string>
     <string name="dark">Koyu</string>
     <string name="full_screen_cover_art_subtitle">Kapağı kare bir kılıf yerine oynatıcının kenarlarına kadar uzatır</string>
+    <string name="portrait_cover_art">4:3 kapak resmi</string>
     <string name="full_screen_detail_cover">Tam ekran albüm/çalma listesi kapağı</string>
     <string name="full_screen_detail_cover_subtitle">Albüm ve çalma listesi kapaklarını çerçeve yerine sayfanın kenarlarına kadar uzatır</string>
     <string name="animated_cover_art_subtitle">Bazı sürümlerin geldiği döngülü videoyu sabit bir kılıf yerine oynatır</string>
@@ -865,6 +869,7 @@
     <string name="listen_together_top_bar_fallback">Yedek · %1$s</string>
 
     <string name="vietnamese">Vietnamca</string>
+    <string name="swedish">İsveççe</string>
 
     <string name="miscellaneous_footer">Etkinleştirildiğinde, uygulamayı son kullanılanlar ekranından kapatmak müzik çalmayı da durdurur.</string>
 
@@ -1657,4 +1662,8 @@
     <string name="source_proxy_test">Bu kaynağın proxy\'sini test et</string>
     <string name="auto_play_on_bluetooth_connection">Bluetooth bağlanınca otomatik oynat</string>
     <string name="auto_play_on_bluetooth_connection_subtitle">Bluetooth kulaklık veya hoparlör bağlandığında çalmayı sürdürür; kendin duraklattıysan sürdürmez</string>
+    <string name="disable_artist_video">Sanatçının döngü videosunu kapat</string>
+    <string name="disable_artist_video_subtitle">Sanatçı sayfalarında ve Ana sayfadaki en iyi seçimlerde döngü videosu yerine sabit fotoğraf gösterir</string>
+    <string name="keep_screen_on">Ekranı açık tut</string>
+    <string name="keep_screen_on_subtitle">Şimdi Çalıyor açıkken ekranı açık tutar; cihazınızın ekran zaman aşımı değişmez</string>
 </resources>

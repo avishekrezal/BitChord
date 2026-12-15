@@ -187,6 +187,7 @@
     <string name="turkish">Turecki</string>
     <string name="thai">Tajski</string>
     <string name="korean">Koreański</string>
+    <string name="persian">Perski</string>
     <string name="show_all">Pokaż wszystkie</string>
     <string name="audio_quality">Jakość audio</string>
     <string name="playback">Odtwarzanie</string>
@@ -233,6 +234,8 @@
     <string name="stop_music_on_close_subtitle">Zatrzymuje odtwarzanie po usunięciu z listy ostatnich aplikacji</string>
     <string name="hide_volume_bar">Ukryj pasek głośności</string>
     <string name="hide_volume_bar_subtitle">Usuwa suwak głośności z głównego odtwarzacza</string>
+    <string name="hide_player_handle">Ukryj uchwyt odtwarzacza</string>
+    <string name="hide_player_handle_subtitle">Usuwa kreskę u góry głównego odtwarzacza</string>
     <string name="hide_status_bar_in_player">Ukryj pasek stanu w odtwarzaczu</string>
     <string name="hide_status_bar_in_player_subtitle">Ukrywa zegar, baterię i ikony powiadomień, gdy główny odtwarzacz jest otwarty</string>
     <string name="hide_song_status">Ukryj status utworu</string>
@@ -247,6 +250,7 @@
     <string name="light">Jasny</string>
     <string name="dark">Ciemny</string>
     <string name="full_screen_cover_art_subtitle">Wyświetla okładkę na całym ekranie odtwarzacza zamiast kwadratowej okładki</string>
+    <string name="portrait_cover_art">Okładka 4:3</string>
     <string name="full_screen_detail_cover">Pełnoekranowa okładka albumu/playlisty</string>
     <string name="full_screen_detail_cover_subtitle">Wyświetla okładki albumów i playlist do krawędzi strony zamiast w ramce</string>
     <string name="animated_cover_art_subtitle">Odtwarza animowaną okładkę dostępną w niektórych wydaniach zamiast statycznej</string>
@@ -854,6 +858,7 @@
     <string name="listen_together_top_bar_fallback">Zapasowy · %1$s</string>
 
     <string name="vietnamese">Wietnamski</string>
+    <string name="swedish">Szwedzki</string>
 
     <string name="miscellaneous_footer">Po włączeniu, zamknięcie aplikacji z listy ostatnio używanych aplikacji zatrzyma odtwarzanie muzyki.</string>
 
@@ -1752,4 +1757,8 @@
     <string name="source_proxy_test">Testuj proxy tego źródła</string>
     <string name="auto_play_on_bluetooth_connection">Autoodtwarzanie po połączeniu Bluetooth</string>
     <string name="auto_play_on_bluetooth_connection_subtitle">Wznawia odtwarzanie po połączeniu słuchawek lub głośnika Bluetooth, chyba że sam je wstrzymałeś</string>
+    <string name="disable_artist_video">Wyłącz zapętlone wideo wykonawcy</string>
+    <string name="disable_artist_video_subtitle">Pokazuje zdjęcie zamiast zapętlonego wideo na stronach wykonawców i w najlepszych propozycjach na stronie głównej</string>
+    <string name="keep_screen_on">Nie wygaszaj ekranu</string>
+    <string name="keep_screen_on_subtitle">Utrzymuje włączony ekran, gdy otwarty jest ekran odtwarzania; czas wygaszania urządzenia się nie zmienia</string>
 </resources>

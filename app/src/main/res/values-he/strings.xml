@@ -186,6 +186,7 @@
     <string name="turkish">טורקית</string>
     <string name="thai">תאית</string>
     <string name="korean">קוריאנית</string>
+    <string name="persian">פרסית</string>
     <string name="show_all">הצג הכול</string>
     <string name="grid_view">רשת</string>
     <string name="list_view">רשימה</string>
@@ -236,6 +237,8 @@
     <string name="stop_music_on_close_subtitle">עוצר את ההשמעה כשמחליקים את האפליקציה החוצה ממסך האפליקציות האחרונות</string>
     <string name="hide_volume_bar">הסתרת סרגל עוצמת הקול</string>
     <string name="hide_volume_bar_subtitle">מסיר את מחוון עוצמת הקול מהנגן הראשי</string>
+    <string name="hide_player_handle">הסתרת ידית הנגן</string>
+    <string name="hide_player_handle_subtitle">מסיר את הקו בראש הנגן הראשי</string>
     <string name="hide_status_bar_in_player">הסתרת שורת המצב בנגן</string>
     <string name="hide_status_bar_in_player_subtitle">מסתיר את השעון, הסוללה וסמלי ההתראות כשהנגן הראשי פתוח</string>
     <string name="hide_song_status">הסתרת סטטוס השיר</string>
@@ -250,6 +253,7 @@
     <string name="light">בהיר</string>
     <string name="dark">כהה</string>
     <string name="full_screen_cover_art_subtitle">מותח את העטיפה עד לקצוות הנגן במקום עטיפה מרובעת</string>
+    <string name="portrait_cover_art">עטיפת אלבום 4:3</string>
     <string name="full_screen_detail_cover">עטיפת אלבום/פלייליסט במסך מלא</string>
     <string name="full_screen_detail_cover_subtitle">מותח את עטיפות האלבומים והפלייליסטים עד לקצוות העמוד במקום עטיפה ממוסגרת</string>
     <string name="animated_cover_art_subtitle">מנגן את סרטון הלופ שמגיע עם חלק מההוצאות במקום עטיפה סטטית</string>
@@ -827,6 +831,7 @@
     <string name="listen_together_top_bar_fallback">גיבוי · %1$s</string>
 
     <string name="vietnamese">וייטנאמית</string>
+    <string name="swedish">שוודית</string>
 
     <string name="miscellaneous_footer">כשמופעל, סגירת האפליקציה ממסך האפליקציות האחרונות תעצור גם את השמעת המוזיקה.</string>
 
@@ -1710,4 +1715,8 @@
     <string name="source_proxy_test">בדוק את הפרוקסי של מקור זה</string>
     <string name="auto_play_on_bluetooth_connection">הפעלה אוטומטית בחיבור Bluetooth</string>
     <string name="auto_play_on_bluetooth_connection_subtitle">ממשיך את הניגון כשאוזניות או רמקול Bluetooth מתחברים, אלא אם השהית אותו בעצמך</string>
+    <string name="disable_artist_video">השבתת סרטון הלולאה של האמן</string>
+    <string name="disable_artist_video_subtitle">מציג תמונת סטילס במקום סרטון הלולאה בדפי אמנים ובבחירות המובילות בדף הבית</string>
+    <string name="keep_screen_on">השארת המסך דלוק</string>
+    <string name="keep_screen_on_subtitle">משאיר את המסך דלוק כל עוד מסך הניגון פתוח; זמן הכיבוי של המכשיר לא משתנה</string>
 </resources>

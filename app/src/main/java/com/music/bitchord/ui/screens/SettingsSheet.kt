@@ -256,6 +256,7 @@ fun SettingsScreen(
     val nerdStats by AppSettings.showNerdStats.collectAsStateWithLifecycle()
     val bestPart by AppSettings.showBestPart.collectAsStateWithLifecycle()
     val listenTogetherButton by AppSettings.showListenTogetherButton.collectAsStateWithLifecycle()
+    val keepScreenOn by AppSettings.keepScreenOn.collectAsStateWithLifecycle()
     val reduceAnimation by AppSettings.reduceAnimation.collectAsStateWithLifecycle()
     val reduceDynamicBlur by AppSettings.reduceDynamicBlur.collectAsStateWithLifecycle()
     val disableBlendEffects by AppSettings.disableBlendEffects.collectAsStateWithLifecycle()
@@ -265,6 +266,7 @@ fun SettingsScreen(
     val liquidGlassSupported = isGlassSupported()
     val lyricsBlur by AppSettings.lyricsBlur.collectAsStateWithLifecycle()
     val animatedCanvas by AppSettings.animatedCanvas.collectAsStateWithLifecycle()
+    val disableArtistVideo by AppSettings.disableArtistVideo.collectAsStateWithLifecycle()
     val canvasOverCellular by AppSettings.canvasOverCellular.collectAsStateWithLifecycle()
     val signatureApiEnabled by AppSettings.signatureApiEnabled.collectAsStateWithLifecycle()
     val signatureApiUrl by AppSettings.signatureApiUrl.collectAsStateWithLifecycle()
@@ -273,6 +275,7 @@ fun SettingsScreen(
     val proxyHost by AppSettings.proxyHost.collectAsStateWithLifecycle()
     val proxyPort by AppSettings.proxyPort.collectAsStateWithLifecycle()
     val fullBleedArtwork by AppSettings.fullBleedArtwork.collectAsStateWithLifecycle()
+    val portraitCoverArt by AppSettings.portraitCoverArt.collectAsStateWithLifecycle()
     val fullBleedDetailArtwork by AppSettings.fullBleedDetailArtwork.collectAsStateWithLifecycle()
     val showTotalDuration by AppSettings.showTotalDuration.collectAsStateWithLifecycle()
     val playerTheme by AppSettings.playerTheme.collectAsStateWithLifecycle()
@@ -305,6 +308,7 @@ fun SettingsScreen(
     val downloadLikedSongs by AppSettings.downloadLikedSongs.collectAsStateWithLifecycle()
     val stopOnTaskRemoved by AppSettings.stopOnTaskRemoved.collectAsStateWithLifecycle()
     val hideVolumeBar by AppSettings.hideVolumeBar.collectAsStateWithLifecycle()
+    val hidePlayerHandle by AppSettings.hidePlayerHandle.collectAsStateWithLifecycle()
     val hideStatusBarInPlayer by AppSettings.hideStatusBarInPlayer.collectAsStateWithLifecycle()
     val hideSongStatus by AppSettings.hideSongStatus.collectAsStateWithLifecycle()
     val autoPlayOnBluetoothConnection by AppSettings.autoPlayOnBluetoothConnection.collectAsStateWithLifecycle()
@@ -1348,6 +1352,19 @@ fun SettingsScreen(
                         onClick = { AppSettings.setFullBleedArtwork(!fullBleedArtwork) },
                     )
                 }
+                // Qualifies the full-screen cover rather than standing on its
+                // own, so one line under it and only while it is on: a card
+                // sleeve has no banner to reshape.
+                if (fullBleedArtwork) {
+                    val portraitCoverArtTitle = stringResource(R.string.portrait_cover_art)
+                    row(portraitCoverArtTitle, "4:3", "3:4", "portrait", "artwork", "cover", divided = false) {
+                        SettingsSubRow(
+                            title = portraitCoverArtTitle,
+                            checked = portraitCoverArt,
+                            onCheckedChange = AppSettings::setPortraitCoverArt,
+                        )
+                    }
+                }
             }
             // Listed at every width: the page itself keeps the framed sleeve
             // wherever a square the window's width wouldn't fit — see
@@ -1414,6 +1431,21 @@ fun SettingsScreen(
                     onClick = { AppSettings.setAnimatedCanvas(!animatedCanvas) },
                 )
             }
+            val disableArtistVideoTitle = stringResource(R.string.disable_artist_video)
+            row(disableArtistVideoTitle, "artist", "video", "motion") {
+                SettingsRow(
+                    icon = SfIcons.Video,
+                    title = disableArtistVideoTitle,
+                    subtitle = stringResource(R.string.disable_artist_video_subtitle),
+                    trailing = {
+                        IosSwitch(
+                            checked = disableArtistVideo,
+                            onCheckedChange = AppSettings::setDisableArtistVideo,
+                        )
+                    },
+                    onClick = { AppSettings.setDisableArtistVideo(!disableArtistVideo) },
+                )
+            }
             // Reads as part of the Animated cover art option above it, not
             // as a separate setting. Nothing to narrow while the clip itself
             // is off. Defaults to off: a clip loops for as long as its track
@@ -1428,6 +1460,8 @@ fun SettingsScreen(
                         onCheckedChange = AppSettings::setCanvasOverCellular,
                     )
                 }
+            }
+            if (animatedCanvas) {
                 val spotifyCanvasTitle = stringResource(R.string.integrate_spotify_canvas)
                 row(spotifyCanvasTitle, "spotify", "canvas", divided = false) {
                     Row(
@@ -1878,6 +1912,21 @@ fun SettingsScreen(
                     onClick = { AppSettings.setHideVolumeBar(!hideVolumeBar) },
                 )
             }
+            val hidePlayerHandleTitle = stringResource(R.string.hide_player_handle)
+            row(hidePlayerHandleTitle, "handle", "dash", "pill", "grabber", "player") {
+                SettingsRow(
+                    icon = SfIcons.DragHandle,
+                    title = hidePlayerHandleTitle,
+                    subtitle = stringResource(R.string.hide_player_handle_subtitle),
+                    trailing = {
+                        IosSwitch(
+                            checked = hidePlayerHandle,
+                            onCheckedChange = AppSettings::setHidePlayerHandle,
+                        )
+                    },
+                    onClick = { AppSettings.setHidePlayerHandle(!hidePlayerHandle) },
+                )
+            }
             val listenTogetherButtonTitle = stringResource(R.string.show_listen_together_button)
             row(listenTogetherButtonTitle, "party", "jam", "output", "headphones", "player") {
                 SettingsRow(
@@ -1891,6 +1940,21 @@ fun SettingsScreen(
                         )
                     },
                     onClick = { AppSettings.setShowListenTogetherButton(!listenTogetherButton) },
+                )
+            }
+            val keepScreenOnTitle = stringResource(R.string.keep_screen_on)
+            row(keepScreenOnTitle, "screen", "awake", "display", "timeout", "player") {
+                SettingsRow(
+                    icon = SfIcons.Brightness,
+                    title = keepScreenOnTitle,
+                    subtitle = stringResource(R.string.keep_screen_on_subtitle),
+                    trailing = {
+                        IosSwitch(
+                            checked = keepScreenOn,
+                            onCheckedChange = AppSettings::setKeepScreenOn,
+                        )
+                    },
+                    onClick = { AppSettings.setKeepScreenOn(!keepScreenOn) },
                 )
             }
             val hideStatusBarTitle = stringResource(R.string.hide_status_bar_in_player)

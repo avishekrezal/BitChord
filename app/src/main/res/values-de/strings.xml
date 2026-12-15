@@ -185,6 +185,7 @@
     <string name="turkish">Türkisch</string>
     <string name="thai">Thailändisch</string>
     <string name="korean">Koreanisch</string>
+    <string name="persian">Persisch</string>
     <string name="show_all">Alle anzeigen</string>
     <string name="grid_view">Raster</string>
     <string name="list_view">Liste</string>
@@ -235,6 +236,8 @@
     <string name="stop_music_on_close_subtitle">Stoppt die Wiedergabe, wenn die App aus den letzten Apps entfernt wird</string>
     <string name="hide_volume_bar">Lautstärkeleiste ausblenden</string>
     <string name="hide_volume_bar_subtitle">Entfernt den Lautstärkeregler aus dem Hauptplayer</string>
+    <string name="hide_player_handle">Player-Griff ausblenden</string>
+    <string name="hide_player_handle_subtitle">Entfernt den Strich oben im Hauptplayer</string>
     <string name="hide_status_bar_in_player">Statusleiste im Player ausblenden</string>
     <string name="hide_status_bar_in_player_subtitle">Blendet Uhr, Akku und Benachrichtigungssymbole aus, solange der Hauptplayer geöffnet ist</string>
     <string name="hide_song_status">Songstatus ausblenden</string>
@@ -249,6 +252,7 @@
     <string name="light">Hell</string>
     <string name="dark">Dunkel</string>
     <string name="full_screen_cover_art_subtitle">Zieht das Cover bis an die Ränder des Players statt es quadratisch darzustellen</string>
+    <string name="portrait_cover_art">4:3-Cover</string>
     <string name="full_screen_detail_cover">Vollbild-Album-/Playlist-Cover</string>
     <string name="full_screen_detail_cover_subtitle">Zieht Album- und Playlist-Cover bis an die Ränder der Seite statt sie gerahmt darzustellen</string>
     <string name="animated_cover_art_subtitle">Spielt das Endlosvideo ab, das manche Veröffentlichungen anstelle eines Standbilds mitbringen</string>
@@ -818,6 +822,7 @@
     <string name="listen_together_top_bar_fallback">Fallback · %1$s</string>
 
     <string name="vietnamese">Vietnamesisch</string>
+    <string name="swedish">Schwedisch</string>
 
     <string name="miscellaneous_footer">Wenn aktiviert, stoppt das Schließen der App aus den letzten Apps auch die Musikwiedergabe.</string>
 
@@ -1700,4 +1705,8 @@
     <string name="source_proxy_test">Proxy dieser Quelle testen</string>
     <string name="auto_play_on_bluetooth_connection">Automatisch abspielen bei Bluetooth-Verbindung</string>
     <string name="auto_play_on_bluetooth_connection_subtitle">Setzt die Wiedergabe fort, wenn sich Bluetooth-Kopfhörer oder ein Lautsprecher verbinden – außer du hast selbst pausiert</string>
+    <string name="disable_artist_video">Loop-Video des Künstlers deaktivieren</string>
+    <string name="disable_artist_video_subtitle">Zeigt auf Künstlerseiten und in den Top-Empfehlungen auf der Startseite ein Standbild statt des Loop-Videos</string>
+    <string name="keep_screen_on">Bildschirm anlassen</string>
+    <string name="keep_screen_on_subtitle">Hält den Bildschirm wach, solange „Wird gespielt“ geöffnet ist; die Bildschirm-Zeitüberschreitung deines Geräts bleibt unverändert</string>
 </resources>

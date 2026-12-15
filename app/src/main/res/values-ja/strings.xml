@@ -180,6 +180,7 @@
     <string name="turkish">トルコ語</string>
     <string name="thai">タイ語</string>
     <string name="korean">韓国語</string>
+    <string name="persian">ペルシア語</string>
     <string name="show_all">すべて表示</string>
     <string name="grid_view">グリッド表示</string>
     <string name="list_view">リスト表示</string>
@@ -230,6 +231,8 @@
     <string name="stop_music_on_close_subtitle">アプリを最近のアプリから消すと再生を停止します</string>
     <string name="hide_volume_bar">音量バーを隠す</string>
     <string name="hide_volume_bar_subtitle">メインプレイヤーから音量スライダーを削除します</string>
+    <string name="hide_player_handle">プレイヤーのハンドルを隠す</string>
+    <string name="hide_player_handle_subtitle">メインプレイヤー上部のバーを削除します</string>
     <string name="hide_status_bar_in_player">プレイヤーでステータスバーを隠す</string>
     <string name="hide_status_bar_in_player_subtitle">メインプレイヤーを開いている間、時計・バッテリー・通知アイコンを非表示にします</string>
     <string name="hide_song_status">曲のステータスを隠す</string>
@@ -244,6 +247,7 @@
     <string name="light">ライト</string>
     <string name="dark">ダーク</string>
     <string name="full_screen_cover_art_subtitle">正方形のジャケットの代わりにカバーをプレイヤーの端まで広げます</string>
+    <string name="portrait_cover_art">4:3 カバーアート</string>
     <string name="full_screen_detail_cover">アルバム/プレイリストの全画面カバー</string>
     <string name="full_screen_detail_cover_subtitle">アルバムとプレイリストのカバーを枠に収めず、ページの端まで広げます</string>
     <string name="animated_cover_art_subtitle">静止画のジャケットの代わりに一部のリリースが持つループ動画を再生します</string>
@@ -798,6 +802,7 @@
     <string name="listen_together_top_bar_fallback">フォールバック · %1$s</string>
 
     <string name="vietnamese">ベトナム語</string>
+    <string name="swedish">スウェーデン語</string>
 
     <string name="miscellaneous_footer">オンにすると、最近のアプリ画面からアプリを終了した際に音楽の再生も停止します。</string>
 
@@ -1672,4 +1677,8 @@
     <string name="source_proxy_test">このソースのプロキシをテスト</string>
     <string name="auto_play_on_bluetooth_connection">Bluetooth接続時に自動再生</string>
     <string name="auto_play_on_bluetooth_connection_subtitle">Bluetoothのヘッドホンやスピーカーが接続されたら再生を再開します（自分で一時停止した場合を除く）</string>
+    <string name="disable_artist_video">アーティストのループ動画をオフ</string>
+    <string name="disable_artist_video_subtitle">アーティストページとホームのトップピックで、ループ動画の代わりに静止画を表示します</string>
+    <string name="keep_screen_on">画面をオンのままにする</string>
+    <string name="keep_screen_on_subtitle">再生画面を開いている間は画面をオンのままにします。端末のスリープ設定は変わりません</string>
 </resources>

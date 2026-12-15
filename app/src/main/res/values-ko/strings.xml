@@ -234,6 +234,7 @@
     <string name="turkish">터키어</string>
     <string name="thai">태국어</string>
     <string name="korean">한국어</string>
+    <string name="persian">페르시아어</string>
     <string name="show_all">모두 표시</string>
     <string name="grid_view">격자</string>
     <string name="list_view">목록</string>
@@ -382,6 +383,8 @@
     <string name="stop_music_on_close_subtitle">최근 앱 화면에서 앱을 밀어 닫으면 재생을 중지합니다</string>
     <string name="hide_volume_bar">음량 막대 숨김</string>
     <string name="hide_volume_bar_subtitle">메인 플레이어에서 음량 슬라이더를 제거합니다</string>
+    <string name="hide_player_handle">플레이어 핸들 숨김</string>
+    <string name="hide_player_handle_subtitle">메인 플레이어 상단의 막대를 제거합니다</string>
     <string name="hide_status_bar_in_player">플레이어에서 상태 표시줄 숨기기</string>
     <string name="hide_status_bar_in_player_subtitle">메인 플레이어를 열었을 때 시계, 배터리, 알림 아이콘을 숨깁니다</string>
     <string name="hide_song_status">음악 상태 숨김</string>
@@ -398,6 +401,7 @@
     <string name="light">밝게</string>
     <string name="dark">어둡게</string>
     <string name="full_screen_cover_art_subtitle">커버를 정사각형 영역에 제한하지 않고 화면 가장자리까지 확대합니다</string>
+    <string name="portrait_cover_art">4:3 앨범 아트</string>
     <string name="full_screen_detail_cover">앨범/재생목록 전체화면 커버</string>
     <string name="full_screen_detail_cover_subtitle">앨범과 재생목록 커버를 페이지 가장자리까지 확대하여 표시합니다</string>
     <string name="animated_cover_art_subtitle">반복 재생되는 영상이 제공되는 음원은 정적인 커버 대신 해당 영상을 재생합니다</string>
@@ -1058,6 +1062,7 @@
     <string name="listen_together_top_bar_fallback">폴백 · %1$s</string>
 
     <string name="vietnamese">베트남어</string>
+    <string name="swedish">스웨덴어</string>
 
     <string name="miscellaneous_footer">켠 경우 최근 앱 화면에서 앱을 닫으면 음악 재생도 멈춥니다.</string>
 
@@ -1547,4 +1552,8 @@
     <string name="source_proxy_test">이 소스의 프록시 테스트</string>
     <string name="auto_play_on_bluetooth_connection">블루투스 연결 시 자동 재생</string>
     <string name="auto_play_on_bluetooth_connection_subtitle">블루투스 헤드폰이나 스피커가 연결되면 재생을 다시 시작합니다. 직접 일시정지한 경우는 제외됩니다</string>
+    <string name="disable_artist_video">아티스트 반복 동영상 끄기</string>
+    <string name="disable_artist_video_subtitle">아티스트 페이지와 홈의 추천 항목에서 반복 동영상 대신 정지 사진을 표시합니다</string>
+    <string name="keep_screen_on">화면 켜짐 유지</string>
+    <string name="keep_screen_on_subtitle">재생 화면이 열려 있는 동안 화면을 켜 둡니다. 기기의 화면 자동 꺼짐 설정은 바뀌지 않습니다</string>
 </resources>

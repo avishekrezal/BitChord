@@ -180,6 +180,7 @@
     <string name="turkish">Turki</string>
     <string name="thai">Thai</string>
     <string name="korean">Korea</string>
+    <string name="persian">Persia</string>
     <string name="show_all">Lihat semua</string>
     <string name="grid_view">Grid</string>
     <string name="list_view">Daftar</string>
@@ -230,6 +231,8 @@
     <string name="stop_music_on_close_subtitle">Menghentikan pemutaran saat aplikasi digeser keluar dari aplikasi terbaru</string>
     <string name="hide_volume_bar">Sembunyikan bilah volume</string>
     <string name="hide_volume_bar_subtitle">Menghapus penggeser volume dari pemutar utama</string>
+    <string name="hide_player_handle">Sembunyikan pegangan pemutar</string>
+    <string name="hide_player_handle_subtitle">Menghapus garis di bagian atas pemutar utama</string>
     <string name="hide_status_bar_in_player">Sembunyikan bilah status di pemutar</string>
     <string name="hide_status_bar_in_player_subtitle">Menyembunyikan jam, baterai, dan ikon notifikasi saat pemutar utama terbuka</string>
     <string name="hide_song_status">Sembunyikan status lagu</string>
@@ -244,6 +247,7 @@
     <string name="light">Terang</string>
     <string name="dark">Gelap</string>
     <string name="full_screen_cover_art_subtitle">Membuat sampul memenuhi tepi pemutar alih-alih berbentuk persegi</string>
+    <string name="portrait_cover_art">Sampul 4:3</string>
     <string name="full_screen_detail_cover">Sampul album/playlist layar penuh</string>
     <string name="full_screen_detail_cover_subtitle">Membuat sampul album dan playlist memenuhi tepi halaman alih-alih berbingkai</string>
     <string name="animated_cover_art_subtitle">Memutar video berulang yang disertakan beberapa rilisan alih-alih sampul diam</string>
@@ -798,6 +802,7 @@
     <string name="listen_together_top_bar_fallback">Cadangan · %1$s</string>
 
     <string name="vietnamese">Vietnam</string>
+    <string name="swedish">Swedia</string>
 
     <string name="miscellaneous_footer">Jika diaktifkan, menutup aplikasi dari layar aplikasi terbaru juga akan menghentikan pemutaran musik.</string>
 
@@ -1671,4 +1676,8 @@
     <string name="source_proxy_test">Uji proksi sumber ini</string>
     <string name="auto_play_on_bluetooth_connection">Putar otomatis saat Bluetooth tersambung</string>
     <string name="auto_play_on_bluetooth_connection_subtitle">Melanjutkan pemutaran saat headphone atau speaker Bluetooth tersambung, kecuali Anda menjedanya sendiri</string>
+    <string name="disable_artist_video">Nonaktifkan video berulang artis</string>
+    <string name="disable_artist_video_subtitle">Menampilkan foto diam sebagai ganti video berulang di halaman artis dan pilihan teratas Beranda</string>
+    <string name="keep_screen_on">Biarkan layar menyala</string>
+    <string name="keep_screen_on_subtitle">Menjaga layar tetap menyala selama Sedang Diputar terbuka; batas waktu layar perangkat tidak berubah</string>
 </resources>
